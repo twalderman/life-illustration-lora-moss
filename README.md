@@ -15,6 +15,8 @@ This is the MOSS-Image version. The version for Z-Image-Turbo is in [life-illust
 3. Start your prompt with the style words below, then describe the picture.
 4. Render with **50 steps** and guidance **3**.
 
+Do you use ComfyUI? See the **[ComfyUI instructions](COMFYUI.md)**. They include a ready workflow.
+
 **Trigger word:** `life_illustration`
 
 **Style words.** The LoRA was trained with all of them, so use the full line:
@@ -106,7 +108,7 @@ Paste the line that it prints as your prompt, and set the picture to the same wi
 
 ## Compatibility
 
-For the MOSS-Image SFT model. The weights use `diffusion_model.*` names in the `safetensors` format. The sample pictures here were made on Apple silicon and come from plain prompts.
+For the MOSS-Image SFT model. The weights use `diffusion_model.*` names in the `safetensors` format. Tested in **ComfyUI 0.49.0**: the LoRA loads without a converter and without custom nodes ([instructions](COMFYUI.md)). The sample pictures here were made on Apple silicon and come from plain prompts.
 
 It does not work with Z-Image-Turbo, FLUX or other models.
 
@@ -133,6 +135,8 @@ The training pictures are not part of this repository.
 |---|---|---|
 | `life_v1.2_moss.safetensors` | 74 MB | [Releases](https://github.com/twalderman/life-illustration-lora-moss/releases/latest) |
 | `PROMPT_GUIDE.md` | | how to write plain and JSON prompts |
+| `COMFYUI.md` | | how to use the LoRA in ComfyUI |
+| `comfyui/life_moss_workflow.json` | | ready workflow for ComfyUI |
 | `prompting/` | | script that makes the JSON prompt, and example drafts |
 | `samples/` | | example pictures, all made with this LoRA except the marked comparison |
 

@@ -69,6 +69,12 @@ It also shows errors that you must correct, and warnings, for example when a wor
 2. Set the picture to **exactly the width and height of the draft** (here 832 x 1216). The boxes are made for that size.
 3. Add the LoRA at scale **1.0**, with 50 steps and guidance 3.
 
+### Result
+
+The draft [`equipment.json`](prompting/examples/equipment.json) gave this picture, at 1024 x 1024 with 50 steps and seed 201:
+
+<img src="samples/json-stretcher.png" width="420" alt="Ambulance stretcher with an orange mattress, side view">
+
 ### The fields
 
 | Field | Meaning |
