@@ -2,7 +2,7 @@
 
 ![Pictures made with Life v1.2](header.png)
 
-A LoRA for [MOSS-Image](https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT) that makes pictures in the **Life Illustration** style: flat vector art with faceless people, for medical and healthcare training materials.
+A LoRA for [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) that makes pictures in the **Life Illustration** style: flat vector art with faceless people, for medical and healthcare training materials.
 
 This is the MOSS-Image version. The version for Z-Image-Turbo is in [life-illustration-lora](https://github.com/twalderman/life-illustration-lora).
 
@@ -11,7 +11,7 @@ This is the MOSS-Image version. The version for Z-Image-Turbo is in [life-illust
 ## Quick start
 
 1. Download `life_v1.2_moss.safetensors` from [Releases](https://github.com/twalderman/life-illustration-lora-moss/releases/latest).
-2. Load the **MOSS-Image SFT** model and add this LoRA at scale **1.0**.
+2. Load the **[MOSS-Image SFT](https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT)** model and add this LoRA at scale **1.0**.
 3. Start your prompt with the style words below, then describe the picture.
 4. Render with **50 steps** and guidance **3**.
 
@@ -106,7 +106,7 @@ Paste the line that it prints as your prompt, and set the picture to the same wi
 
 ## Compatibility
 
-Made and tested with ComfyBox on Apple silicon. The weights use `diffusion_model.*` names in the `safetensors` format. Other tools that support MOSS-Image LoRAs have not been tested. The sample pictures here come from plain prompts.
+For the MOSS-Image SFT model. The weights use `diffusion_model.*` names in the `safetensors` format. The sample pictures here were made on Apple silicon and come from plain prompts.
 
 It does not work with Z-Image-Turbo, FLUX or other models.
 
@@ -163,4 +163,4 @@ The style is based on Laerdal Medical's Life Illustration style. This LoRA is no
 ## Thanks
 
 - [Laerdal Medical](https://laerdal.com) for the Life Illustration style
-- [OpenMOSS](https://huggingface.co/OpenMOSS-Team) for MOSS-Image
+- [OpenMOSS](https://github.com/OpenMOSS/MOSS-Image) for MOSS-Image ([code and user guide](https://github.com/OpenMOSS/MOSS-Image), [models](https://huggingface.co/OpenMOSS-Team))
