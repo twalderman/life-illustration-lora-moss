@@ -1,0 +1,60 @@
+{
+  "width": 1344,
+  "height": 768,
+  "bbox_coord_space": "abs",
+  "bbox_format": "xyxy",
+  "summary": {
+    "canvas": "single",
+    "caption": "One person gives chest compressions to a man who lies on his back on the floor, while a second person kneels at his head with an open AED, on a plain white background.",
+    "palette": [
+      "#6BC2BE",
+      "#266580",
+      "#F2D0BA",
+      "#856147",
+      "#37A851",
+      "#332E2A"
+    ]
+  },
+  "items": [
+    {
+      "label": "character",
+      "caption": "A man with light skin and brown hair lies flat on his back on the floor, head to the right, bare chest with two AED pads, dark blue trousers and white shoes.",
+      "bbox": [
+        200,
+        540,
+        1080,
+        690
+      ]
+    },
+    {
+      "label": "character",
+      "caption": "A woman with dark brown skin and black hair in a bun, teal T-shirt and dark trousers, kneels behind the man, arms straight, both hands on the centre of his chest.",
+      "bbox": [
+        560,
+        180,
+        860,
+        660
+      ]
+    },
+    {
+      "label": "character",
+      "caption": "A man with medium skin and short black hair, green sweater and grey trousers, kneels near the man's head on the right and reaches to the AED.",
+      "bbox": [
+        980,
+        280,
+        1230,
+        680
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "A small green AED box, lid open, on the floor.",
+      "bbox": [
+        1090,
+        600,
+        1220,
+        690
+      ]
+    }
+  ]
+}

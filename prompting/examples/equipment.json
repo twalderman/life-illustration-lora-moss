@@ -1,0 +1,22 @@
+{
+  "width": 1024,
+  "height": 1024,
+  "bbox_coord_space": "abs",
+  "bbox_format": "xyxy",
+  "summary": {
+    "canvas": "single",
+    "caption": "An ambulance stretcher with an orange mattress, side view, on a plain white background."
+  },
+  "items": [
+    {
+      "label": "object",
+      "caption": "A wheeled stretcher with the head end raised, orange mattress, two black straps, grey metal frame and four blue wheels.",
+      "bbox": [
+        90,
+        300,
+        940,
+        760
+      ]
+    }
+  ]
+}

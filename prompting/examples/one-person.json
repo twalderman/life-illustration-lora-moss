@@ -1,0 +1,22 @@
+{
+  "width": 832,
+  "height": 1216,
+  "bbox_coord_space": "abs",
+  "bbox_format": "xyxy",
+  "summary": {
+    "canvas": "single",
+    "caption": "A healthcare worker stands and writes on a tablet, full body, on a plain white background."
+  },
+  "items": [
+    {
+      "label": "character",
+      "caption": "A woman with brown skin, black curly hair and glasses, teal scrubs, purple-blue gloves and white shoes, stands turned slightly to the left and holds a dark tablet in one hand.",
+      "bbox": [
+        230,
+        90,
+        610,
+        1140
+      ]
+    }
+  ]
+}

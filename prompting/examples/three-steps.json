@@ -1,0 +1,49 @@
+{
+  "width": 1472,
+  "height": 640,
+  "bbox_coord_space": "abs",
+  "bbox_format": "xyxy",
+  "summary": {
+    "canvas": "multi_panel",
+    "caption": "Three separate steps of using an AED, side by side from left to right, on a plain white background with white space between them.",
+    "palette": [
+      "#6BC2BE",
+      "#F2D0BA",
+      "#B78B6B",
+      "#37A851",
+      "#332E2A"
+    ]
+  },
+  "items": [
+    {
+      "label": "character",
+      "caption": "First step: a woman with brown skin and black hair in a bun, teal T-shirt and dark trousers, kneels beside an open green AED on the floor and presses its power button with one finger.",
+      "bbox": [
+        50,
+        150,
+        470,
+        590
+      ]
+    },
+    {
+      "label": "character",
+      "caption": "Second step: the same woman with brown skin and black hair in a bun, teal T-shirt and dark trousers, kneels behind a man who lies on his back with a bare chest. One pad is on the man's upper right chest below the collarbone, and she presses the other on his lower left side below the armpit.",
+      "bbox": [
+        526,
+        150,
+        946,
+        590
+      ]
+    },
+    {
+      "label": "character",
+      "caption": "Third step: the same woman with brown skin and black hair in a bun, teal T-shirt and dark trousers, kneels away from the man on the floor and touches nothing, both arms stretched out to the sides.",
+      "bbox": [
+        1002,
+        150,
+        1422,
+        590
+      ]
+    }
+  ]
+}
