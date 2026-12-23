@@ -10,7 +10,7 @@ This is the MOSS-Image version. The version for Z-Image-Turbo is in [life-illust
 
 ## Quick start
 
-1. Download `life_v1.2_moss.safetensors` from [Releases](../../releases/latest).
+1. Download `life_v1.2_moss.safetensors` from [Releases](https://github.com/twalderman/life-illustration-lora-moss/releases/latest).
 2. Load the **MOSS-Image SFT** model and add this LoRA at scale **1.0**.
 3. Start your prompt with the style words below, then describe the picture.
 4. Render with **50 steps** and guidance **3**.
@@ -131,7 +131,7 @@ The training pictures are not part of this repository.
 
 | File | Size | Where |
 |---|---|---|
-| `life_v1.2_moss.safetensors` | 74 MB | [Releases](../../releases/latest) |
+| `life_v1.2_moss.safetensors` | 74 MB | [Releases](https://github.com/twalderman/life-illustration-lora-moss/releases/latest) |
 | `PROMPT_GUIDE.md` | | how to write plain and JSON prompts |
 | `prompting/` | | script that makes the JSON prompt, and example drafts |
 | `samples/` | | example pictures, all made with this LoRA except the marked comparison |
